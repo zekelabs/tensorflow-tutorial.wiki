@@ -10,7 +10,7 @@
 * Machine Learning algorithms using TensorFlow are created using such graphs
 
 #### What are some well-known products developed using TensorFlow ?
-* Language translation
+* Language translation - From english to hindi to make learning easy.
 * Smart Reply in Gmail & LinkedIn
 * Diabetic retinopathy in image present or not - one of the major cause of blindness
 * Music Creation
