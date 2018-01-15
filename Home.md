@@ -1,11 +1,17 @@
-#Always Smile
+# Always Smile
+# 1 sec before and after eye movement
 #### What is TensorFlow ?
 
 * TensorFlow is an open source software library by Google designed for developing deep learning applications.
+
 * It converts algorithm to data flow graphs, consisting of edges & nodes. 
+
 * Edges represent Tensors. And they are core element of multi-dimensional data storage very similar to NumPy.
+
 * Nodes in the graph represent mathematical operations like add/subtract/multiply etc.
+
 * Flexible architecture makes deployment really easy on CPU, GPU mobile or anything else.
+
 * This is inherently designed for developing deep-learning applications but can be used for developing traditional machine learning code. 
 
 #### What are some well-known products developed using TensorFlow ?
