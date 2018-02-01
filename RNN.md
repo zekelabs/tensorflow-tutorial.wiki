@@ -21,3 +21,5 @@
 * If Output is 64 bit numbers - a single hidden layer of these nodes can represent 2^64^N
 
 ![](https://www.safaribooksonline.com/library/view/deep-learning/9781491924570/assets/dpln_0422.png)
+
+![](https://www.safaribooksonline.com/library/view/deep-learning/9781491924570/assets/dpln_0423.png)
