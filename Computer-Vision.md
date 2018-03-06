@@ -1,0 +1,6 @@
+1. Classification - Labeling image with an object
+2. Detection or localization and segmentation - Finds an object in the image & localize the object with a bounding box. Segmentation is a task of doing fine separation of objects
+![](https://www.safaribooksonline.com/library/view/deep-learning-for/9781788295628/assets/687bbea7-9a5b-49ed-8cc4-922287baf429.png)
+3. Similarity learning
+4. Image captioning
+5. Video analysis
